@@ -1,0 +1,12 @@
+{
+  "name": "jira-board-discovery",
+  "description": "A Claude skill that designs the right Jira board and workflow for your team by interviewing the manager.",
+  "owner": { "name": "IlyasQ1" },
+  "plugins": [
+    {
+      "name": "jira-board-discovery",
+      "source": "./",
+      "description": "Interview a manager and recommend the Jira board, workflow and project structure that fits their team."
+    }
+  ]
+}

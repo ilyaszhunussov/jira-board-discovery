@@ -1,0 +1,10 @@
+{
+  "name": "jira-board-discovery",
+  "version": "1.0.0",
+  "description": "Interviews a manager about their team's real process and recommends the Jira setup that fits: board type, workflow, issue types, fields, automation and reports.",
+  "author": { "name": "IlyasQ1", "url": "https://github.com/ilyaszhunussov" },
+  "homepage": "https://github.com/ilyaszhunussov/jira-board-discovery",
+  "repository": "https://github.com/ilyaszhunussov/jira-board-discovery",
+  "license": "MIT",
+  "keywords": ["jira", "agile", "scrum", "kanban", "workflow", "project-management", "atlassian"]
+}
